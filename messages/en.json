@@ -1,0 +1,142 @@
+{
+	"Metadata": {
+		"title": "Fero-Ferfe — Iron Trade | Import & Export",
+		"titleTemplate": "%s | Fero-Ferfe",
+		"description": "Fero-Ferfe — import and export of steel and iron. Quality products from Arcelor Mittal, delivery across all of Macedonia.",
+		"ogTitle": "Fero-Ferfe — Iron Trade",
+		"ogDescription": "Import and export of steel and iron. Quality, trust and experience since 2013.",
+		"aboutTitle": "About Us",
+		"aboutDescription": "Get to know Fero-Ferfe — import and export of steel and iron since 2013. Experience, loyalty and quality.",
+		"contactTitle": "Contact",
+		"contactDescription": "Contact us for all your inquiries. Phone: +389 70 266 375, Email: info@feroferfe.com"
+	},
+	"Header": {
+		"about": "About",
+		"contact": "Contact",
+		"closeMenu": "Close menu",
+		"openMenu": "Open menu",
+		"logoAlt": "Fero-Ferfe"
+	},
+	"Footer": {
+		"brand": "Fero-Ferfe",
+		"tagline": "Iron Trade — Import & Export.\nGrow with confidence.",
+		"navigation": "Navigation",
+		"home": "Home",
+		"about": "About",
+		"contact": "Contact",
+		"contactHeading": "Contact",
+		"phone": "+389 70 266 375",
+		"email": "info@feroferfe.com",
+		"address": "Orce Nikolov 182/3-10, Skopje",
+		"copyright": "© {year} Fero-Ferfe. All rights reserved.",
+		"madeBy": "Made by"
+	},
+	"Hero": {
+		"label": "Import — Export",
+		"title": "Fero-Ferfe",
+		"description": "Steel and iron trade. Quality, trust and experience since 2013.",
+		"aboutButton": "About Us",
+		"contactButton": "Contact"
+	},
+	"ValueProps": {
+		"heading": "Why Fero-Ferfe?",
+		"subheading": "Buy our steel and get the best — quality, price and service.",
+		"qualityTitle": "Quality",
+		"qualityDescription": "We offer the highest quality products, imported from Arcelor Mittal — a world leader in steel production.",
+		"loyaltyTitle": "Loyalty",
+		"loyaltyDescription": "Loyalty is not built in a day. Our priority is long-term partnership with every client.",
+		"reliabilityTitle": "Reliability",
+		"reliabilityDescription": "Punctuality is our priority and your benefit. Every order delivered on time.",
+		"experienceTitle": "Experience",
+		"experienceDescription": "Active since 2013. Our director has over 30 years of experience in the industry."
+	},
+	"SocialProof": {
+		"heading": "Over 100 satisfied clients",
+		"description": "Our proof of quality and success are the satisfied clients with whom we build long-term partnerships."
+	},
+	"Products": {
+		"heading": "Our Products",
+		"subheading": "We import from Arcelor Mittal — a world leader in steel and iron production.",
+		"rebarCoilName": "Rebar in Coil",
+		"rebarCoilNameEn": "Rebar in Coil",
+		"rebarName": "Deformed Concrete Rebar",
+		"rebarNameEn": "Deformed Concrete Rebar",
+		"wireRodName": "Hot-Rolled Wire Rod",
+		"wireRodNameEn": "Hot-Rolled Wire Rod",
+		"wireMeshName": "Wire Mesh",
+		"wireMeshNameEn": "Wire Mesh",
+		"downloadCatalog": "Download Catalog"
+	},
+	"CompanyOverview": {
+		"heading": "About Us",
+		"subheading": "Get to know Fero-Ferfe — your trusted partner for steel and iron.",
+		"companyTitle": "Our Company",
+		"companyDescription": "Fero-Ferfe — import and export of iron and steel.",
+		"foundedTitle": "Founded",
+		"foundedDescription": "Active since 2013 on the Macedonian market.",
+		"locationTitle": "Location",
+		"locationDescription": "Skopje, Republic of North Macedonia.",
+		"supplierTitle": "Supplier",
+		"supplierDescription": "We import from Arcelor Mittal — a world leader.",
+		"productsTitle": "Products",
+		"productsDescription": "A wide range of steel and iron products.",
+		"characteristicsTitle": "Characteristics",
+		"characteristicsDescription": "Experience, loyalty, quality, reliability."
+	},
+	"CompanyDescription": {
+		"heading": "Our Story",
+		"paragraph1": "Fero-Ferfe was founded in 2013 with a mission to provide high-quality steel and iron products to the Macedonian market. We import directly from Arcelor Mittal and serve buyers across the entire country.",
+		"paragraph2": "Our director has over 30 years of experience in the industry, giving us deep understanding of our clients' needs and the market.",
+		"paragraph3": "The main characteristics of our work are: experience, loyalty, high product quality, reliability and accessibility for every client.",
+		"imageAlt": "Steel construction"
+	},
+	"Mission": {
+		"heading": "Our Mission",
+		"qualityTitle": "Quality Products",
+		"qualityDescription": "We sell exclusively high-quality products.",
+		"pricesTitle": "Lowest Prices",
+		"pricesDescription": "We strive for the lowest prices on the market.",
+		"deliveryTitle": "Fast & Safe Delivery",
+		"deliveryDescription": "We provide fast and reliable delivery to every client.",
+		"partnershipTitle": "Joint Partnership",
+		"partnershipDescription": "Our goal is to meet your needs and build joint partnerships."
+	},
+	"ContactInfo": {
+		"heading": "Contact Us",
+		"subheading": "Call us anytime! We are at your disposal for all your questions.",
+		"addressLabel": "Address",
+		"addressValue": "Orce Nikolov 182/3-10\nSkopje, North Macedonia",
+		"phoneLabel": "Phone",
+		"phoneValue": "+389 70 266 375",
+		"emailLabel": "Email",
+		"emailValue": "info@feroferfe.com",
+		"hoursLabel": "Working Hours",
+		"hoursValue": "Mon — Fri: 08:00 — 17:00"
+	},
+	"ContactForm": {
+		"nameLabel": "Name",
+		"namePlaceholder": "Your name",
+		"nameError": "Name must be at least 2 characters.",
+		"emailLabel": "Email",
+		"emailPlaceholder": "email@example.com",
+		"emailError": "Please enter a valid email.",
+		"messageLabel": "Message",
+		"messagePlaceholder": "Your message...",
+		"messageError": "Message must be at least 10 characters.",
+		"submitting": "Sending...",
+		"submit": "Send Message",
+		"successTitle": "Message Sent!",
+		"successMessage": "Thank you for reaching out. We will get back to you soon."
+	},
+	"MapEmbed": {
+		"title": "Fero-Ferfe Location"
+	},
+	"NotFound": {
+		"heading": "Page Not Found",
+		"description": "The page you are looking for does not exist or has been moved.",
+		"backHome": "Back to Home"
+	},
+	"LanguageSwitcher": {
+		"label": "Change language"
+	}
+}

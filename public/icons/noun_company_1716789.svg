@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="100px" width="100px" fill="#000000" xml:space="preserve" style="shape-rendering:geometricPrecision;text-rendering:geometricPrecision;image-rendering:optimizeQuality;" viewBox="0 0 847 847" x="0px" y="0px" fill-rule="evenodd" clip-rule="evenodd"><defs><style type="text/css">
+   
+    .str0 {stroke:black;stroke-width:8.46;stroke-linecap:round;stroke-linejoin:round}
+    .fil0 {fill:none}
+    .fil1 {fill:#000000}
+   
+  </style></defs><g><polygon class="fil0 str0" points="34,786 817,786 817,809 34,809 "></polygon><polyline class="fil0 str0" points="78,786 78,545 167,510 167,786 "></polyline><polyline class="fil0 str0" points="167,510 227,545 227,786 "></polyline><polyline class="fil0 str0" points="227,545 227,243 309,185 309,486 341,486 341,786 "></polyline><polyline class="fil0 str0" points="309,185 425,243 426,478 480,478 480,786 "></polyline><polyline class="fil0 str0" points="480,478 480,104 571,38 709,103 709,582 773,582 773,786 "></polyline><polygon class="fil0 str0" points="494,506 494,115 571,60 571,506 "></polygon><polygon class="fil1" points="167,786 167,510 78,545 78,786 "></polygon><polygon class="fil1" points="227,545 227,786 341,786 341,486 309,486 309,185 227,243 "></polygon><polygon class="fil1" points="494,115 494,506 571,506 571,60 "></polygon></g></svg>
