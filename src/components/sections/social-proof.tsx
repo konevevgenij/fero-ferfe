@@ -5,7 +5,7 @@ export async function SocialProof() {
 	const t = await getTranslations("SocialProof");
 
 	return (
-		<section className="py-24">
+		<section className="py-20">
 			<div className="mx-auto max-w-3xl px-6 text-center">
 				<div className="mx-auto mb-6 flex size-16 items-center justify-center rounded-full bg-primary/10 text-primary">
 					<HandshakeIcon className="size-8" />

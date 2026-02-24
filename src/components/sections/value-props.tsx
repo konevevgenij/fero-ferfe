@@ -29,9 +29,9 @@ export async function ValueProps() {
 	];
 
 	return (
-		<section className="py-24">
+		<section className="py-20">
 			<div className="mx-auto max-w-6xl px-6">
-				<div className="mb-16 text-center">
+				<div className="mb-12 text-center">
 					<h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
 						{t("heading")}
 					</h2>
