@@ -35,9 +35,9 @@ export async function Products() {
 	];
 
 	return (
-		<section className="bg-secondary/30 py-20">
+		<section className="bg-secondary/30 py-16">
 			<div className="mx-auto max-w-6xl px-6">
-				<div className="mb-12 text-center">
+				<div className="mb-10 text-center">
 					<h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
 						{t("heading")}
 					</h2>
