@@ -7,7 +7,7 @@ export async function Hero() {
 	const t = await getTranslations("Hero");
 
 	return (
-		<section className="relative flex min-h-[90vh] items-center justify-center overflow-hidden">
+		<section className="relative flex min-h-[65vh] items-center justify-center overflow-hidden">
 			{/* Background */}
 			<Image
 				src="/photos/city-skyline.jpg"
